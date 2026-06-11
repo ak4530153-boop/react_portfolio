@@ -4,7 +4,7 @@ import TwitterIcon from "@mui/icons-material/Twitter";
 import GitHubIcon from "@mui/icons-material/GitHub";
 import YouTubeIcon from "@mui/icons-material/YouTube";
 
-// Material Kit 2 React components
+// Kishann Mishra React components
 import MKTypography from "components/MKTypography";
 
 // Images
@@ -14,7 +14,7 @@ const date = new Date().getFullYear();
 
 export default {
   brand: {
-    name: "Material Kit 2",
+    name: "Kishann Mishra",
     image: logoCT,
     route: "/",
   },
@@ -83,7 +83,7 @@ export default {
         variant="button"
         fontWeight="regular"
       >
-        Creative Tim
+        Kishann Mishra
       </MKTypography>
       .
     </MKTypography>

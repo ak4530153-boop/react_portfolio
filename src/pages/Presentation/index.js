@@ -1,6 +1,6 @@
 /*
 =========================================================
-* Material Kit 2 React - v2.1.0
+* Kishann Mishra React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -18,33 +18,33 @@ import Container from "@mui/material/Container";
 import Grid from "@mui/material/Grid";
 import Card from "@mui/material/Card";
 
-// Material Kit 2 React components
+// Kishann Mishra React components
 import MKBox from "components/MKBox";
 import MKTypography from "components/MKTypography";
 import MKSocialButton from "components/MKSocialButton";
 
-// Material Kit 2 React examples
+// Kishann Mishra React examples
 import DefaultNavbar from "examples/Navbars/DefaultNavbar";
 import DefaultFooter from "examples/Footers/DefaultFooter";
-import FilledInfoCard from "examples/Cards/InfoCards/FilledInfoCard";
+//import FilledInfoCard from "examples/Cards/InfoCards/FilledInfoCard";
 
 // Presentation page sections
-import Counters from "pages/Presentation/sections/Counters";
-import Information from "pages/Presentation/sections/Information";
-import DesignBlocks from "pages/Presentation/sections/DesignBlocks";
-import Pages from "pages/Presentation/sections/Pages";
+//import Counters from "pages/Presentation/sections/Counters";
+//import Information from "pages/Presentation/sections/Information";
+//import DesignBlocks from "pages/Presentation/sections/DesignBlocks";
+//import Pages from "pages/Presentation/sections/Pages";
 import Testimonials from "pages/Presentation/sections/Testimonials";
 import Download from "pages/Presentation/sections/Download";
 
 // Presentation page components
-import BuiltByDevelopers from "pages/Presentation/components/BuiltByDevelopers";
+//import BuiltByDevelopers from "pages/Presentation/components/BuiltByDevelopers";
 
 // Routes
 import routes from "routes";
 import footerRoutes from "footer.routes";
 
 // Images
-import bgImage from "assets/images/bg-presentation.jpg";
+import bgImage from "assets/images/ace-combat-8-wings-7680x4320-26606.jpg";
 
 function Presentation() {
   return (
@@ -71,30 +71,45 @@ function Presentation() {
         }}
       >
         <Container>
-          <Grid container item xs={12} lg={7} justifyContent="center" mx="auto">
+         <Grid
+  container
+  item
+  xs={12}
+  lg={8}
+  justifyContent="center"
+  mx="auto"
+  textAlign="center"
+>
             <MKTypography
               variant="h1"
               color="white"
               mt={-6}
               mb={1}
-              sx={({ breakpoints, typography: { size } }) => ({
-                [breakpoints.down("md")]: {
-                  fontSize: size["3xl"],
-                },
-              })}
+              sx={{
+                fontSize: { xs: "3rem", md: "5rem" },
+                fontFamily: "'Montserrat', sans-serif",
+                fontWeight: 800,
+                textShadow: "0 4px 20px rgba(0,0,0,0.5)",
+                letterSpacing: "2px",
+              }}
             >
-              Material Kit 2 React{" "}
+              Kishan Mishra
             </MKTypography>
-            <MKTypography
-              variant="body1"
-              color="white"
-              textAlign="center"
-              px={{ xs: 6, lg: 12 }}
-              mt={1}
-            >
-              Free & Open Source Web UI Kit built over ReactJS &amp; MUI. Join over 1.6 million
-              developers around the world.
-            </MKTypography>
+           <MKTypography
+  variant="h4"
+  color="white"
+  textAlign="center"
+  px={{ xs: 2, lg: 8 }}
+  mt={2}
+  sx={{
+    fontWeight: 400,
+    textShadow: "0 2px 10px rgba(0,0,0,0.5)",
+  }}
+>
+  B.Tech IT Student • React Developer • AI Enthusiast
+  <br />
+  Building modern web applications and exploring AI technologies.
+</MKTypography>
           </Grid>
         </Container>
       </MKBox>
@@ -109,57 +124,78 @@ function Presentation() {
           boxShadow: ({ boxShadows: { xxl } }) => xxl,
         }}
       >
-        <Counters />
-        <Information />
-        <DesignBlocks />
-        <Pages />
-        <Container sx={{ mt: 6 }}>
-          <BuiltByDevelopers />
-        </Container>
-        <Container>
-          <Grid container spacing={3}>
-            <Grid item xs={12} lg={4}>
-              <FilledInfoCard
-                variant="gradient"
-                color="info"
-                icon="flag"
-                title="Getting Started"
-                description="Check the possible ways of working with our product and the necessary files for building your own project."
-                action={{
-                  type: "external",
-                  route: "https://www.creative-tim.com/learning-lab/react/overview/material-kit/",
-                  label: "Let's start",
-                }}
-              />
-            </Grid>
-            <Grid item xs={12} lg={4}>
-              <FilledInfoCard
-                color="info"
-                icon="precision_manufacturing"
-                title="Plugins"
-                description="Get inspiration and have an overview about the plugins that we used to create the Material Kit."
-                action={{
-                  type: "external",
-                  route: "https://www.creative-tim.com/learning-lab/react/overview/datepicker/",
-                  label: "Read more",
-                }}
-              />
-            </Grid>
-            <Grid item xs={12} lg={4}>
-              <FilledInfoCard
-                color="info"
-                icon="apps"
-                title="Components"
-                description="Material Kit is giving you a lot of pre-made components, that will help you to build UI's faster."
-                action={{
-                  type: "external",
-                  route: "https://www.creative-tim.com/learning-lab/react/alerts/material-kit/",
-                  label: "Read more",
-                }}
-              />
-            </Grid>
-          </Grid>
-        </Container>
+{/* <Counters /> */}
+{/* <Information /> */}
+{/* <DesignBlocks /> */}
+{/* <Pages /> */}
+
+<Container sx={{ py: 8 }}>
+  <MKTypography
+    variant="h2"
+    textAlign="center"
+    fontWeight="bold"
+    mb={4}
+  >
+    About Me
+  </MKTypography>
+
+  <MKTypography
+    variant="body1"
+    textAlign="center"
+    color="text"
+    px={{ xs: 2, md: 10 }}
+  >
+    I'm Kishan Mishra, a B.Tech Information Technology student at IMS Engineering
+    College. I enjoy building modern web applications using React, learning
+    Artificial Intelligence, and solving real-world problems through technology.
+  </MKTypography>
+</Container>
+
+
+
+<Container sx={{ py: 6 }}>
+  <MKTypography
+    variant="h2"
+    textAlign="center"
+    fontWeight="bold"
+    mb={5}
+  >
+    Skills
+  </MKTypography>
+
+  <Grid container spacing={3}>
+    {[
+      "Java",
+      "Python",
+      "React",
+      "JavaScript",
+      "HTML/CSS",
+      "SQL",
+      "Git & GitHub",
+      "AI / ML",
+    ].map((skill) => (
+      <Grid item xs={6} md={3} key={skill}>
+        <Card
+          sx={{
+            p: 3,
+            textAlign: "center",
+            transition: "0.3s",
+            cursor: "pointer",
+            "&:hover": {
+              transform: "translateY(-8px)",
+            },
+          }}
+        >
+          <MKTypography variant="h6">
+            {skill}
+          </MKTypography>
+        </Card>
+      </Grid>
+    ))}
+  </Grid>
+</Container>
+
+
         <Testimonials />
         <Download />
         <MKBox pt={18} pb={6}>
