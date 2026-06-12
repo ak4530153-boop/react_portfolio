@@ -2,10 +2,10 @@ const badgesSimpleCode = `// @mui material components
 import Container from "@mui/material/Container";
 import Grid from "@mui/material/Grid";
 
-// Kishann Mishra React components
+// Adityaa Kumar React components
 import MKBox from "components/MKBox";
 
-// Kishann Mishra React examples
+// Adityaa Kumar React examples
 import Breadcrumbs from "examples/Breadcrumbs";
 
 function BreadcrumbsEL() {

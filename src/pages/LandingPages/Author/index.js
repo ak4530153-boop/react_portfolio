@@ -1,6 +1,6 @@
 /*
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -16,10 +16,10 @@ Coded by www.creative-tim.com
 // @mui material components
 import Card from "@mui/material/Card";
 
-// Kishann Mishra React components
+// Adityaa Kumar React components
 import MKBox from "components/MKBox";
 
-// Kishann Mishra React examples
+// Adityaa Kumar React examples
 import DefaultNavbar from "examples/Navbars/DefaultNavbar";
 
 // Author page sections

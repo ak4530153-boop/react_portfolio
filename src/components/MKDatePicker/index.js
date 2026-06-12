@@ -1,6 +1,6 @@
 /**
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -22,7 +22,7 @@ import Flatpickr from "react-flatpickr";
 // react-flatpickr styles
 import "flatpickr/dist/flatpickr.css";
 
-// Kishann Mishra React components
+// Adityaa Kumar React components
 import MKInput from "components/MKInput";
 
 function MKDatePicker({ input, ...rest }) {

@@ -1,6 +1,6 @@
 /*
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -18,12 +18,12 @@ import Container from "@mui/material/Container";
 import Grid from "@mui/material/Grid";
 import Card from "@mui/material/Card";
 
-// Kishann Mishra React components
+// Adityaa Kumar React components
 import MKBox from "components/MKBox";
 import MKTypography from "components/MKTypography";
 import MKSocialButton from "components/MKSocialButton";
 
-// Kishann Mishra React examples
+// Adityaa Kumar React examples
 import DefaultNavbar from "examples/Navbars/DefaultNavbar";
 import DefaultFooter from "examples/Footers/DefaultFooter";
 //import FilledInfoCard from "examples/Cards/InfoCards/FilledInfoCard";
@@ -44,9 +44,10 @@ import routes from "routes";
 import footerRoutes from "footer.routes";
 
 // Images
-import bgImage from "assets/images/ace-combat-8-wings-7680x4320-26606.jpg";
+
 
 function Presentation() {
+  const bgVideo = "/videos/bg.mp4";
   return (
     <>
       <DefaultNavbar
@@ -59,17 +60,42 @@ function Presentation() {
         }}
         sticky
       />
-      <MKBox
-        minHeight="75vh"
-        width="100%"
-        sx={{
-          backgroundImage: `url(${bgImage})`,
-          backgroundSize: "cover",
-          backgroundPosition: "top",
-          display: "grid",
-          placeItems: "center",
-        }}
-      >
+<MKBox
+  minHeight="75vh"
+  width="100%"
+  sx={{
+    position: "relative",
+    overflow: "hidden",
+    display: "grid",
+    placeItems: "center",
+  }}
+>
+  <video
+  autoPlay
+  muted
+  loop
+  playsInline
+  style={{
+    position: "absolute",
+    top: 0,
+    left: 0,
+    width: "100%",
+    height: "100%",
+    objectFit: "cover",
+    zIndex: -2,
+  }}
+>
+  <source src={bgVideo} type="video/mp4" />
+</video>
+
+<div
+  style={{
+    position: "absolute",
+    inset: 0,
+    background: "rgba(0,0,0,0.45)",
+    zIndex: -1,
+  }}
+/>
         <Container>
          <Grid
   container
@@ -93,7 +119,7 @@ function Presentation() {
                 letterSpacing: "2px",
               }}
             >
-              Kishan Mishra
+              Aditya Kumar
             </MKTypography>
            <MKTypography
   variant="h4"

@@ -1,6 +1,6 @@
 /**
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -14,9 +14,9 @@ Coded by www.creative-tim.com
 */
 
 /**
- * The base breakpoints for the Kishann Mishra React.
+ * The base breakpoints for the Adityaa Kumar React.
  * You can add new breakpoints using this file.
- * You can customized the breakpoints for the entire Kishann Mishra React using thie file.
+ * You can customized the breakpoints for the entire Adityaa Kumar React using thie file.
  */
 
 export default {

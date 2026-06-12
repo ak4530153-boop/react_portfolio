@@ -1,7 +1,7 @@
 /* eslint-disable no-param-reassign */
 /**
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -14,10 +14,10 @@ Coded by www.creative-tim.com
 * The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 */
 
-// Kishann Mishra React components
+// Adityaa Kumar React components
 import MKBox from "components/MKBox";
 
-// Kishann Mishra React examples
+// Adityaa Kumar React examples
 import DefaultNavbar from "examples/Navbars/DefaultNavbar";
 
 // Routes

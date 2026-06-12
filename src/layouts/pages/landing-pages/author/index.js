@@ -1,6 +1,6 @@
 /*
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -13,7 +13,7 @@ Coded by www.creative-tim.com
 * The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 */
 
-// Kishann Mishra React pages
+// Adityaa Kumar React pages
 import Author from "pages/LandingPages/Author";
 
 export default function AuthorPage() {

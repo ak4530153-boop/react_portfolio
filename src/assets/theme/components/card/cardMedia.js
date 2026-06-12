@@ -1,6 +1,6 @@
 /**
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -13,10 +13,10 @@ Coded by www.creative-tim.com
 * The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 */
 
-// Kishann Mishra React Base Styles
+// Adityaa Kumar React Base Styles
 import borders from "assets/theme/base/borders";
 
-// Kishann Mishra React Helper Functions
+// Adityaa Kumar React Helper Functions
 import pxToRem from "assets/theme/functions/pxToRem";
 
 const { borderRadius } = borders;

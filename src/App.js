@@ -1,6 +1,6 @@
 /**
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -22,11 +22,11 @@ import { Routes, Route, Navigate, useLocation } from "react-router-dom";
 import { ThemeProvider } from "@mui/material/styles";
 import CssBaseline from "@mui/material/CssBaseline";
 
-// Kishann Mishra React themes
+// Adityaa Kumar React themes
 import theme from "assets/theme";
 import Presentation from "layouts/pages/presentation";
 
-// Kishann Mishra React routes
+// Adityaa Kumar React routes
 import routes from "routes";
 
 export default function App() {

@@ -1,6 +1,6 @@
 /**
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -14,15 +14,15 @@ Coded by www.creative-tim.com
 */
 
 /**
- * The base box-shadow styles for the Kishann Mishra React.
+ * The base box-shadow styles for the Adityaa Kumar React.
  * You can add new box-shadow using this file.
- * You can customized the box-shadow for the entire Kishann Mishra React using thie file.
+ * You can customized the box-shadow for the entire Adityaa Kumar React using thie file.
  */
 
-// Kishann Mishra React Base Styles
+// Adityaa Kumar React Base Styles
 import colors from "assets/theme/base/colors";
 
-// Kishann Mishra React Helper Functions
+// Adityaa Kumar React Helper Functions
 import boxShadow from "assets/theme/functions/boxShadow";
 
 const { black, white, tabs, coloredShadows } = colors;

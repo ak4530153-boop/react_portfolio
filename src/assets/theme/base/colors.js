@@ -1,6 +1,6 @@
 /**
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -14,9 +14,9 @@ Coded by www.creative-tim.com
 */
 
 /**
- * The base colors for the Kishann Mishra React.
+ * The base colors for the Adityaa Kumar React.
  * You can add new color using this file.
- * You can customized the colors for the entire Kishann Mishra React using thie file.
+ * You can customized the colors for the entire Adityaa Kumar React using thie file.
  */
 
 export default {

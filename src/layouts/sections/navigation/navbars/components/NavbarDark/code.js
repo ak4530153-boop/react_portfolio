@@ -1,7 +1,7 @@
-const navbarDarkCode = `// Kishann Mishra React components
+const navbarDarkCode = `// Adityaa Kumar React components
 import MKBox from "components/MKBox";
 
-// Kishann Mishra React examples
+// Adityaa Kumar React examples
 import DefaultNavbar from "examples/Navbars/DefaultNavbar";
 
 // Routes

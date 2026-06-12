@@ -1,6 +1,6 @@
 /**
 =========================================================
-* Kishann Mishra React - v2.1.0
+* Adityaa Kumar React - v2.1.0
 =========================================================
 
 * Product Page: https://www.creative-tim.com/product/material-kit-react
@@ -18,7 +18,7 @@ import { forwardRef, createContext, useContext, useMemo } from "react";
 // prop-types is a library for typechecking of props
 import PropTypes from "prop-types";
 
-// Kishann Mishra React components
+// Adityaa Kumar React components
 import MKBox from "components/MKBox";
 
 // Custom styles for MKPagination
@@ -31,7 +31,7 @@ const MKPagination = forwardRef(
   ({ item, variant, color, size, active, children, placement, ...rest }, ref) => {
     const context = useContext(Context);
     const paginationSize = context?.size || null;
-    const paginationProps = useMemo(() => ({ variant, color, size }), []);
+    const paginationProps = useMemo(() => ({ variant, color, size }),[variant, color, size]);
     let placementValue = "flex-end";
 
     if (placement === "left") {
