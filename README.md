@@ -1,26 +1,24 @@
-# Kishan Mishra Portfolio
+# Aditya Kumar Portfolio
 
-🚀 Personal portfolio website built with React.js and Material UI.
+A modern portfolio website built with React and Material UI.
 
 ## About Me
 
-I am a B.Tech Information Technology student at IMS Engineering College with interests in:
+Hi, I'm Aditya Kumar, a B.Tech IT student and aspiring web developer.
 
-- React Development
-- Artificial Intelligence
-- Java Programming
-- Web Development
-
-## Tech Stack
+## Skills
 
 - React.js
-- Material UI
 - JavaScript
-- HTML5
-- CSS3
+- HTML
+- CSS
+- Material UI
+- Git & GitHub
 
-## Contact
+## Features
 
-Email: kishanmishra182005@gmail.com
-
-GitHub: https://github.com/kishancodes1209
+- Responsive Design
+- Video Background Hero Section
+- Modern UI
+- Project Showcase
+- Contact Section
